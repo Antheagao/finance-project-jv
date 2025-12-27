@@ -1,0 +1,18 @@
+# Required images:
+# - dashboard.png (Main dashboard/homepage)
+# - create-expense.png (Create expense form)
+# - view-expenses.png (Expenses list view)
+# - update-expense.png (Edit expense form)
+# - delete-expense.png (Delete expense confirmation)
+# - create-budget.png (Create budget form)
+# - view-budgets.png (Budgets list view)
+# - update-budget.png (Edit budget form)
+# - delete-budget.png (Delete budget confirmation)
+# - create-category.png (Create category form)
+# - view-categories.png (Categories list view)
+# - update-category.png (Edit category form)
+# - delete-category.png (Delete category confirmation)
+# - reports-dashboard.png (Reports/analytics dashboard)
+# - category-analytics.png (Category-wise analytics)
+# - monthly-trends.png (Monthly trends visualization)
+
